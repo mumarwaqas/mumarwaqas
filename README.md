@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Umar Waqas 👋
 
-<!--
-**mumarwaqas/mumarwaqas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Senior PHP Developer with 10+ years of experience building scalable, secure, and high-performing web applications.
 
-Here are some ideas to get you started:
+## Skills
+- Laravel backend development
+- Custom WordPress themes and plugins
+- RESTful API development and integrations
+- WooCommerce and e-commerce solutions
+- Stripe and PayPal integrations
+- Vue.js, Tailwind CSS, and Bootstrap
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+I enjoy writing clean, maintainable code and building solutions that solve real business problems.
+
+🚀 Open to freelance projects and remote opportunities
