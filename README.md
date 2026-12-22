@@ -1,12 +1,12 @@
 <div align="center">
 
-# ✦ MUHAMMAD UMAR WAQAS ✦
+# Muhammad Umar Waqas
 
-### Senior Full-Stack PHP & Laravel Developer | Next.js, Strapi & WordPress Architect
+### Senior Full-Stack PHP & Laravel Developer | Next.js, Strapi, WordPress & WooCommerce Architect
 
-📍 Lahore, Punjab, Pakistan · 📞 +92 323 4462168 · 📧 [umarwaqas2007@gmail.com](mailto:umarwaqas2007@gmail.com)
+Lahore, Punjab, Pakistan (PKT / UTC+5) · +92 323 4462168 · [umarwaqas2007@gmail.com](mailto:umarwaqas2007@gmail.com)
 
-🌐 [umarwaqas.com](https://www.umarwaqas.com) · 🔗 [linkedin.com/in/umar-waqas](https://www.linkedin.com/in/umar-waqas) · 💼 [richquill.com](https://richquill.com)
+[Portfolio: umarwaqas.com](https://www.umarwaqas.com) · [LinkedIn: linkedin.com/in/umar-waqas](https://www.linkedin.com/in/umar-waqas) · [Rich Quill: richquill.com](https://richquill.com)
 
 [[https://img.shields.io/badge/LinkedIn-2K%2B%20Followers-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/umar-waqas)
 [[https://img.shields.io/badge/Experience-12%2B%20Years-22c55e?style=for-the-badge]](#work-experience)
@@ -19,16 +19,16 @@
 
 ## Professional Summary
 
-I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** based in **Lahore, Pakistan**, with **12+ years of web development experience** (since August 2014) and **5+ years of production Laravel** engineering. I architect secure, scalable backend systems, **Next.js + Headless CMS (Strapi, Sanity)** platforms, custom **WordPress and WooCommerce** solutions, and **REST/GraphQL APIs** for businesses worldwide.
+I'm **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** based in **Lahore, Pakistan**, with **12+ years of web development experience** (since August 2014) and **5+ years building production Laravel** systems. I architect secure, scalable backends, **Next.js + Headless CMS (Strapi, Sanity)** platforms, custom **WordPress and WooCommerce** solutions, and **REST/GraphQL APIs** for businesses worldwide.
 
 | Area | Detailed Capabilities |
 | :--- | :--- |
 | **Backend Development** | Design robust **Laravel** systems with RESTful APIs, secure authentication (Sanctum/Passport), role-based access control (RBAC), queues and workers, optimized MySQL database architecture (normalization, indexing, relationships), and scalable service-oriented logic. |
-| **Headless CMS & Frontend** | Build decoupled **Next.js + Strapi** and **Sanity CMS** platforms with REST/GraphQL on-demand revalidation, RTL/LTR responsive UIs, **Tailwind CSS**, **Blade**, **Bootstrap**, **JavaScript (ES6+)**, **jQuery**, and **AJAX**. |
-| **CMS & eCommerce** | Develop responsive websites, custom web applications, and eCommerce platforms using **WordPress**, **WooCommerce**, custom themes from scratch, child themes, OOP plugins, **ACF**, **LearnDash**, and custom post types (CPTs). |
-| **Payment Integrations** | Integrate **Stripe** and **PayPal** for one-time payments, recurring subscriptions, invoice generation, refund handling, automated webhook reconciliation, and PCI-compliant tokenization workflows. |
-| **Performance & Technical SEO** | Implement on-page SEO (meta tags, headings, alt text), technical SEO (JSON-LD schema markup, XML sitemaps, `robots.txt`), speed optimization (caching, image compression, Cloudflare CDN/DNS/SSL, minification), Core Web Vitals tuning, and security hardening. |
-| **Business Solutions** | Build tailored platforms including dual-panel RBAC CMS dashboards, automated **Order Management Systems (OMS)**, dynamic PHP loan calculators, travel booking engines, and custom **CodeIgniter** portals. |
+| **CMS & eCommerce** | Build responsive websites, custom web applications, and eCommerce platforms using **WordPress**, **WooCommerce**, custom themes from scratch, child themes, OOP plugins, **ACF**, **LearnDash**, and custom post types (CPTs). |
+| **Headless CMS & Frontend** | Create clean, responsive interfaces using **Next.js**, **Strapi**, **Sanity CMS**, **Tailwind CSS**, **Blade**, **Bootstrap**, **JavaScript (ES6+)**, **jQuery**, and **AJAX**, including RTL/LTR layouts. |
+| **Payment Integrations** | Integrate **Stripe** and **PayPal** for one-time payments, recurring subscriptions, invoice generation, refund handling, webhook reconciliation, and PCI-compliant tokenization workflows. |
+| **Performance & Technical SEO** | Implement on-page SEO (meta tags, headings, alt text), technical SEO (JSON-LD schema markup, XML sitemaps, `robots.txt`), site speed optimization (caching, image compression, Cloudflare CDN/DNS/SSL, minification), Core Web Vitals tuning, and security hardening. |
+| **Business Solutions** | Build tailored systems including dual-panel RBAC CMS dashboards, automated **Order Management Systems (OMS)**, dynamic PHP loan calculators, travel booking engines, and custom **CodeIgniter** portals. |
 
 ---
 
@@ -40,72 +40,86 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 | :--- | :--- | :--- | :--- | :--- |
 | 01 | **PHP Programming** | ⭐⭐⭐⭐⭐ Expert | PHP 8.x, OOP, MVC, Design Patterns, PSR Standards, Composer | 12+ |
 | 02 | **WordPress Development** | ⭐⭐⭐⭐⭐ Expert | Custom Themes, OOP Plugins, WooCommerce, ACF, LearnDash, WP REST API | 10+ |
-| 03 | **Database Design** | ⭐⭐⭐⭐⭐ Expert | MySQL, 3NF Normalization, Indexing, Complex Queries, Migrations | 12+ |
+| 03 | **Database Design** | ⭐⭐⭐⭐⭐ Expert | MySQL, Indexing, 3NF Normalization, Complex Queries, Migrations | 12+ |
 | 04 | **API Integration** | ⭐⭐⭐⭐⭐ Expert | RESTful APIs, GraphQL, Stripe, PayPal, Telecom APIs, Webhooks, OAuth2 | 8+ |
 | 05 | **Laravel Development** | ⭐⭐⭐⭐⭐ Expert | Eloquent ORM, REST APIs, Queues & Workers, Passport, Sanctum, Cashier | 5+ |
-| 06 | **WooCommerce Solutions** | ⭐⭐⭐⭐ Advanced | API Product Sync, Custom Checkout, Payment Gateways, Subscriptions | 7+ |
+| 06 | **WooCommerce Solutions** | ⭐⭐⭐⭐ Advanced | Product Sync, Custom Checkout, Payment Gateways, Subscriptions | 7+ |
 | 07 | **Next.js & Headless CMS** | ⭐⭐⭐⭐ Advanced | Next.js, Strapi, Sanity CMS, Tailwind CSS, On-Demand Revalidation | Production |
-| 08 | **Technical SEO & Performance** | ⭐⭐⭐⭐ Advanced | On-Page SEO, JSON-LD Schema, Core Web Vitals, Cloudflare, GSC | 6+ |
+| 08 | **Technical SEO Optimization** | ⭐⭐⭐⭐ Advanced | On-Page SEO, JSON-LD Schema, Core Web Vitals, Google Analytics, GSC | 6+ |
 | 09 | **Payment Gateways** | ⭐⭐⭐⭐ Advanced | Stripe, PayPal, Subscriptions, Webhook Reconciliation, PCI Practices | 6+ |
-| 10 | **CodeIgniter** | ⭐⭐⭐⭐ Advanced | MVC, Custom CMS, Helpers, REST Web Services, News Portals | 5+ |
+| 10 | **CodeIgniter** | ⭐⭐⭐⭐ Advanced | MVC, Libraries, Helpers, Custom CMS, REST Services | 5+ |
 
 </div>
 
 ### Detailed Expertise Breakdown
 
 <details>
-<summary><b>Click to expand: Laravel Development (Expert · 5+ Years)</b></summary>
+<summary><b>Click to expand: Laravel Development (Expert — 5+ Years)</b></summary>
 
 | Component | Expertise Level | Key Skills |
 | :--- | :--- | :--- |
-| **Core Framework** | ⭐⭐⭐⭐⭐ | Service Container, Service Providers, Middleware, Routing, Blade |
+| **Core Framework** | ⭐⭐⭐⭐⭐ | Service Container, Service Providers, Facades, Middleware, Routing, Blade |
 | **Eloquent ORM** | ⭐⭐⭐⭐⭐ | Relationships (all types), Scopes, Accessors/Mutators, Casts, Eager Loading |
 | **Authentication & RBAC** | ⭐⭐⭐⭐⭐ | Sanctum (SPA/Token), Passport (OAuth2), Policies, Gates, Multi-auth |
 | **API Development** | ⭐⭐⭐⭐⭐ | RESTful APIs, API Resources, Rate Limiting, Versioning, Postman/OpenAPI |
-| **Queues & Jobs** | ⭐⭐⭐⭐⭐ | Database/Redis queues, Workers, Failed job handling, Task scheduling |
-| **Payments & Billing** | ⭐⭐⭐⭐ | Laravel Cashier, Stripe/PayPal webhook verification, Invoicing, Refunds |
-| **Migrations & Seeding** | ⭐⭐⭐⭐⭐ | Schema builder, Rollbacks, Seeders, Factories, Version-controlled schemas |
+| **Queues & Jobs** | ⭐⭐⭐⭐⭐ | Database/Redis queues, Workers, Failed job handling, Batches |
+| **Task Scheduling** | ⭐⭐⭐⭐⭐ | Cron expressions, Task output, Automated synchronization |
+| **Payments & Billing** | ⭐⭐⭐⭐ | Laravel Cashier, Stripe/PayPal webhooks, Invoicing, Refunds |
 
 </details>
 
 <details>
-<summary><b>Click to expand: WordPress & WooCommerce Development (Expert · 10+ Years)</b></summary>
+<summary><b>Click to expand: WordPress & WooCommerce Development (Expert — 10+ Years)</b></summary>
 
 | Component | Expertise Level | Key Skills |
 | :--- | :--- | :--- |
-| **Theme Development** | ⭐⭐⭐⭐⭐ | Custom themes from scratch, Child themes, Template hierarchy, Responsive UI |
+| **Theme Development** | ⭐⭐⭐⭐⭐ | Custom themes from scratch, Child themes, Template hierarchy |
 | **Plugin Development** | ⭐⭐⭐⭐⭐ | OOP plugins, Hooks (Actions/Filters), Shortcodes, Widgets, REST API endpoints |
-| **WooCommerce** | ⭐⭐⭐⭐ | Third-party API product/pricing sync, Payment gateways, Custom checkout |
-| **ACF & LMS** | ⭐⭐⭐⭐⭐ | Advanced Custom Fields (Flexible content, Repeaters, Options), LearnDash |
-| **WordPress REST API** | ⭐⭐⭐⭐⭐ | Custom endpoints, Auth integration, Post/Page/Taxonomy queries |
-| **Security Hardening** | ⭐⭐⭐⭐⭐ | Nonces, Capabilities, Data sanitization/escaping, SQL injection/XSS prevention |
+| **WooCommerce** | ⭐⭐⭐⭐ | Third-party API product sync, Payment gateways, Custom checkout |
+| **ACF (Advanced Custom Fields)** | ⭐⭐⭐⭐⭐ | Custom fields, Flexible content, Repeater fields, Options pages, JSON sync |
+| **LearnDash LMS** | ⭐⭐⭐⭐ | Gated clinician/compliance learning portals and course workflows |
+| **WordPress REST API** | ⭐⭐⭐⭐⭐ | Custom endpoints, Authentication, Post/Page/Taxonomy queries |
+| **Security Hardening** | ⭐⭐⭐⭐⭐ | Nonces, Capabilities, Data sanitization/escaping, Login security |
 | **Performance** | ⭐⭐⭐⭐⭐ | Caching, Database optimization, Cloudflare CDN, Lazy loading, WebP |
 
 </details>
 
 <details>
-<summary><b>Click to expand: Headless CMS & Payment Gateways (Advanced)</b></summary>
+<summary><b>Click to expand: Payment Gateways (Advanced)</b></summary>
 
-| Platform / Gateway | Integration Type | Features Implemented |
+| Gateway | Integration Type | Features Implemented |
 | :--- | :--- | :--- |
-| **Next.js + Strapi** | REST & GraphQL | Decoupled frontends, On-demand revalidation, RTL/LTR Tailwind UI, RBAC |
-| **Sanity CMS** | Headless CMS | Structured content modeling and production business websites |
-| **Stripe** | Direct + Webhooks | Checkout Sessions, Payment Intents, Subscriptions, Invoices, Refunds, Dispute handling |
-| **PayPal** | REST API + Webhooks | Orders API, Subscriptions API, Payouts, Webhook verification, IPN handling |
-| **PCI Best Practices** | Tokenization | No raw card storage, Secure webhook signature verification, HTTPS enforcement |
+| **Stripe** | Direct + Webhooks | Checkout Sessions, Payment Intents, Customer Portal, Subscriptions, Invoices, Refunds, Dispute handling |
+| **PayPal** | REST API + Webhooks | Orders API, Subscriptions API, Payouts, Dispute resolution, Webhook verification, IPN handling |
+| **PCI Best Practices** | Tokenization | No raw card data storage, Secure webhook verification, HTTPS enforcement |
 
 </details>
 
 <details>
-<summary><b>Click to expand: Database Design (Expert · 12+ Years)</b></summary>
+<summary><b>Click to expand: Headless CMS & Frontend Development</b></summary>
+
+| Technology | Expertise Level | Key Skills |
+| :--- | :--- | :--- |
+| **Next.js** | ⭐⭐⭐⭐ | Decoupled frontends, On-demand revalidation, SEO-friendly routing |
+| **Strapi Headless CMS** | ⭐⭐⭐⭐ | REST/GraphQL APIs, Content modeling, RBAC |
+| **Sanity CMS** | ⭐⭐⭐⭐ | Structured content schemas, Production business websites |
+| **Tailwind CSS** | ⭐⭐⭐⭐ | Utility-first styling, RTL/LTR responsive layouts, Custom configs |
+| **Bootstrap** | ⭐⭐⭐⭐⭐ | Responsive grid, Components, Custom themes, RTL support |
+| **JavaScript (ES6+)** | ⭐⭐⭐⭐⭐ | Promises/Async-Await, Modules, Fetch API, Embeddable widgets |
+| **jQuery & AJAX** | ⭐⭐⭐⭐⭐ | DOM manipulation, Async form submissions, Live calculators |
+
+</details>
+
+<details>
+<summary><b>Click to expand: Database Design (Expert — 12+ Years)</b></summary>
 
 | Skill | Expertise Level | Description |
 | :--- | :--- | :--- |
-| **Normalization** | ⭐⭐⭐⭐⭐ | 1NF, 2NF, 3NF — Eliminate redundancy and enforce referential integrity |
+| **Normalization** | ⭐⭐⭐⭐⭐ | 1NF, 2NF, 3NF — Eliminate redundancy, ensure data integrity |
 | **Indexing Strategy** | ⭐⭐⭐⭐⭐ | Primary/Foreign keys, Composite indexes, Full-text search, Performance tuning |
 | **Complex Queries** | ⭐⭐⭐⭐⭐ | Joins (INNER/LEFT/RIGHT), Subqueries, Unions, Aggregations |
-| **Query Optimization** | ⭐⭐⭐⭐⭐ | `EXPLAIN` analysis, Slow query review, Eager loading, Caching |
-| **Migrations & Seeding** | ⭐⭐⭐⭐⭐ | Schema builder, Rollbacks, Seeders, Factories, Database version control |
+| **Query Optimization** | ⭐⭐⭐⭐⭐ | `EXPLAIN` analysis, Slow query review, Query caching, Eager loading |
+| **Migrations & Seeding** | ⭐⭐⭐⭐⭐ | Schema builder, Rollbacks, Seeders, Factories, Version control |
 
 </details>
 
@@ -115,13 +129,14 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 
 | Service Category | What I Deliver | Real-World Examples | Technologies Used |
 | :--- | :--- | :--- | :--- |
-| **Laravel Backend Systems** | RESTful APIs, authentication, RBAC, Eloquent relationships, queues, task scheduling, automated email notifications | SaaS dashboards, admin panels, OMS platforms, backend APIs | Laravel, MySQL, Sanctum, Passport, Cashier |
-| **Headless CMS Platforms** | Decoupled frontends, REST/GraphQL APIs, on-demand revalidation, multilingual RTL/LTR UI | Brand platforms, content-driven business sites | Next.js, Strapi, Sanity CMS, Tailwind CSS |
-| **WordPress & WooCommerce** | Custom themes, OOP plugins, ACF layouts, LearnDash LMS, WooCommerce stores, automated API sync | Corporate sites, e-commerce stores, clinician/learning portals | WordPress, WooCommerce, ACF, LearnDash, WP REST API |
-| **Payment Gateway Integration** | One-time payments, recurring subscriptions, invoices, refunds, webhook reconciliation, PCI practices | Order platforms, subscription sites, booking engines | Stripe, PayPal, Laravel Cashier |
-| **Technical SEO & Performance** | Metadata, JSON-LD schema markup, caching, CDN/DNS setup, Core Web Vitals, security hardening | E-commerce stores, financial tool portals, corporate sites | Cloudflare, Google Analytics, Search Console, Lighthouse |
-| **Custom Business Solutions** | Order management systems, dynamic loan calculators, booking engines, telecom rate displays, multi-step forms | Financial tools, telecom rate portals, travel booking systems | PHP 8.x, Laravel, CodeIgniter, WordPress, jQuery, AJAX, MySQL |
-| **API Development & Integration** | Custom RESTful APIs, third-party API sync (telecom, payment, inventory), webhook listeners | Product sync cron jobs, SMS/Call/Fax portals, automation | Laravel API Resources, Guzzle, cURL, Postman, GraphQL |
+| **Laravel Backend Systems** | RESTful APIs, authentication, RBAC, Eloquent relationships, queues, task scheduling, email notifications | SaaS dashboards, admin panels, OMS platforms, CRM backends | Laravel, MySQL, Sanctum, Passport, Cashier |
+| **Next.js & Headless CMS** | Decoupled web platforms, REST/GraphQL content delivery, on-demand revalidation, RTL/LTR UI | Brand platforms, content-heavy corporate sites | Next.js, Strapi, Sanity CMS, Tailwind CSS |
+| **WordPress & WooCommerce** | Custom themes, OOP plugins, ACF, LearnDash LMS, WooCommerce stores, automated API sync | Corporate websites, e-commerce stores, learning portals | WordPress Core, WP API, ACF, LearnDash, WooCommerce |
+| **Payment Gateway Integration** | One-time payments, recurring subscriptions, invoices, refunds, webhook reconciliation, PCI practices | Subscription platforms, booking engines, order portals | Stripe, PayPal, Laravel Cashier |
+| **SEO & Performance Optimization** | On-page SEO, metadata, JSON-LD schema markup, caching, CDN, Core Web Vitals, security hardening | E-commerce stores, financial portals, corporate sites | Google Analytics, Search Console, Cloudflare, Lighthouse |
+| **Custom Business Solutions** | Order management systems, loan calculators, booking engines, telecom rate displays, multi-step forms | Financial calculators, telecom portals, travel booking systems | PHP 8.x, Laravel, CodeIgniter, WordPress, jQuery, AJAX, MySQL |
+| **API Development & Integration** | Custom RESTful APIs, third-party API sync (telecom, payment, inventory), webhook endpoints | Automated inventory sync, SMS/Call/Fax portals | Laravel API Resources, Guzzle, cURL, Postman, GraphQL |
+| **Security & Maintenance** | XSS/CSRF/SQL injection prevention, data sanitization, backups, updates, uptime monitoring | Long-term client support, security audits | Laravel Security, WordPress Hardening, Cloudflare DNS/SSL |
 
 ---
 
@@ -130,38 +145,38 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 ### Languages
 | Language | Proficiency | Years | Key Use Cases |
 | :--- | :--- | :--- | :--- |
-| **PHP (8.x)** | ⭐⭐⭐⭐⭐ Expert | 12+ | Backend architecture, APIs, CMS development, custom web apps, MCP servers |
-| **JavaScript (ES6+)** | ⭐⭐⭐⭐ Advanced | 8+ | Frontend interactivity, AJAX, embeddable widgets, form validation |
+| **PHP (8.x)** | ⭐⭐⭐⭐⭐ Expert | 12+ | Backend logic, APIs, CMS development, custom web apps, MCP servers |
+| **JavaScript (ES6+)** | ⭐⭐⭐⭐ Advanced | 8+ | Frontend interactivity, AJAX, embeddable calculator widgets, validation |
 | **HTML5** | ⭐⭐⭐⭐⭐ Expert | 12+ | Semantic markup, accessibility, SEO structure |
-| **CSS3** | ⭐⭐⭐⭐⭐ Expert | 12+ | Responsive design, RTL/LTR layouts, Flexbox, Grid |
-| **SQL** | ⭐⭐⭐⭐⭐ Expert | 12+ | Schema design, complex queries, joins, indexing, query optimization |
+| **CSS3** | ⭐⭐⭐⭐⭐ Expert | 12+ | Responsive design, RTL/LTR styling, Flexbox, Grid |
+| **SQL** | ⭐⭐⭐⭐⭐ Expert | 12+ | Schema design, complex queries, optimization, joins, indexing |
 
 ### Frameworks & Libraries
 | Technology | Proficiency | Years | Key Use Cases |
 | :--- | :--- | :--- | :--- |
-| **Laravel** | ⭐⭐⭐⭐⭐ Expert | 5+ | REST APIs, Eloquent ORM, Queues & Workers, Passport, Sanctum, Cashier, Blade |
-| **CodeIgniter** | ⭐⭐⭐⭐ Advanced | 5+ | Lightweight web apps, custom CMS, news portals, Rich Quill platform |
-| **Next.js** | ⭐⭐⭐⭐ Advanced | Production | Decoupled frontends with Strapi Headless CMS and on-demand revalidation |
-| **Node.js** | ⭐⭐⭐ Working | — | MVC starter architecture, RESTful web app templates, utility tooling |
-| **Tailwind CSS** | ⭐⭐⭐⭐ Advanced | 3+ | Utility-first styling, responsive RTL/LTR components |
-| **Bootstrap** | ⭐⭐⭐⭐⭐ Expert | 10+ | Responsive grids, admin interfaces, rapid prototyping |
-| **jQuery & AJAX** | ⭐⭐⭐⭐⭐ Expert | 10+ | DOM manipulation, async form submissions, live calculators |
+| **Laravel** | ⭐⭐⭐⭐⭐ Expert | 5+ | REST APIs, Eloquent, queues, task scheduling, Passport, Sanctum, Cashier |
+| **CodeIgniter** | ⭐⭐⭐⭐ Advanced | 5+ | Custom CMS, news portals, Rich Quill platform |
+| **Next.js** | ⭐⭐⭐⭐ Advanced | Production | Decoupled frontends with Strapi Headless CMS |
+| **Node.js** | ⭐⭐⭐ Working | — | MVC starter architecture, RESTful web app templates |
+| **Tailwind CSS** | ⭐⭐⭐⭐ Advanced | 3+ | Utility-first styling, RTL/LTR responsive components |
+| **Bootstrap** | ⭐⭐⭐⭐⭐ Expert | 10+ | Responsive grids, admin UI, rapid prototyping |
+| **jQuery & AJAX** | ⭐⭐⭐⭐⭐ Expert | 10+ | DOM manipulation, async forms, live calculations |
 
 ### CMS, Headless & eCommerce
 | Platform | Proficiency | Key Use Cases |
 | :--- | :--- | :--- |
-| **WordPress** | ⭐⭐⭐⭐⭐ Expert | Custom themes, OOP plugins, security hardening, multisite, REST API |
-| **WooCommerce** | ⭐⭐⭐⭐ Advanced | Catalogs, API inventory/pricing sync, custom checkout, payment gateways |
+| **WordPress** | ⭐⭐⭐⭐⭐ Expert | Custom themes, OOP plugins, WooCommerce, multisite, REST API |
+| **WooCommerce** | ⭐⭐⭐⭐ Advanced | Product catalogs, checkout customization, payment gateways, API sync |
 | **Strapi Headless CMS** | ⭐⭐⭐⭐ Advanced | Decoupled Next.js content architecture, RBAC, REST/GraphQL |
-| **Sanity CMS** | ⭐⭐⭐⭐ Advanced | Production business websites across New Zealand clients |
-| **ACF & LearnDash** | ⭐⭐⭐⭐⭐ Expert | Flexible content layouts, options pages, gated LMS/compliance workflows |
+| **Sanity CMS** | ⭐⭐⭐⭐ Advanced | Production business websites |
+| **ACF & LearnDash** | ⭐⭐⭐⭐⭐ Expert | Custom meta boxes, flexible layouts, gated LMS portals |
 
 ### Databases, Payments & Dev Tools
 | Category | Tools & Platforms |
 | :--- | :--- |
 | **Databases** | MySQL (Expert, 12+ yrs), SQLite |
 | **Payment Gateways** | Stripe (Direct + Webhooks, 6+ yrs), PayPal (REST API + Webhooks, 6+ yrs) |
-| **Infrastructure & SEO** | Cloudflare DNS/SSL, cPanel, Google Analytics, Google Search Console, Technical SEO, Core Web Vitals |
+| **Infrastructure & SEO** | Cloudflare DNS/SSL, cPanel, Google Analytics, Google Search Console, Technical SEO |
 | **Development Tools** | Git, Composer, NPM, Postman, VS Code |
 
 ---
@@ -175,17 +190,17 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 | [Node-MVC](https://github.com/mumarwaqas/Node-MVC) | Lightweight Node.js MVC architecture starter template for RESTful web applications. | `nodejs`, `mvc`, `javascript`, `starter-template`, `rest-api` |
 | [mumarwaqas](https://github.com/mumarwaqas/mumarwaqas) | GitHub profile README for Muhammad Umar Waqas — Senior Full-Stack PHP, Laravel, Next.js & WordPress Developer. | `profile-readme`, `laravel`, `php`, `wordpress`, `nextjs` |
 
-> **Note:** Most commercial and agency systems are maintained in private repositories. Visit [umarwaqas.com](https://www.umarwaqas.com) or email [umarwaqas2007@gmail.com](mailto:umarwaqas2007@gmail.com) for architecture walkthroughs and live demo references.
+> **Note:** Most client and agency projects are maintained in private repositories. Visit [umarwaqas.com](https://www.umarwaqas.com) or contact me at [umarwaqas2007@gmail.com](mailto:umarwaqas2007@gmail.com) for portfolio walkthroughs and live demo references.
 
 ---
 
-## Selected Independent & Client Work
+## Selected Independent & Client Projects
 
-- **[Rich Quill](https://richquill.com):** Independent digital financial tools platform and publication built on a custom CodeIgniter CMS stack, featuring interactive financial calculators, bulk publishing workflows, and technical SEO architecture.
-- **[Half Million](https://halfm.sa):** Decoupled **Next.js + Strapi Headless CMS** platform built with Wulooj, featuring REST/GraphQL on-demand revalidation, RTL/LTR Tailwind CSS UI, and RBAC.
-- **PHP Stdio MCP Server:** Zero-dependency PHP 8+ Model Context Protocol (MCP) server providing web scraping, SEO inspection, and Laravel codebase tooling.
-- **Sanity CMS Production Sites:** [Horizon Networks](https://horizonnetworks.nz), [Aquaheat](https://aquaheat.co.nz), [Cool Logic](https://coollogic.co.nz), [Hamilton Plumbing](https://hamiltonplumbing.nz), [Colt](https://colt.co.nz), and [Classic Metal](https://classicmetal.co.nz).
-- **Custom eCommerce & Web Platforms:** [Powerful 4x4](https://powerful4x4.co.nz), [NexGen Boxes](https://nexgenboxes.com), [PixPine](https://pixpine.com), [Plus Printers](https://plusprinters.com), and [Details RE](https://details-re.com).
+- **[Rich Quill](https://richquill.com)** — Independent digital financial tools platform and publication built on a custom CodeIgniter CMS stack, featuring interactive financial calculators, bulk publishing workflows, and technical SEO architecture.
+- **[Half Million](https://halfm.sa)** — Decoupled **Next.js + Strapi Headless CMS** platform built with Wulooj, featuring REST/GraphQL on-demand revalidation, RTL/LTR Tailwind CSS UI, and RBAC.
+- **PHP Stdio MCP Server** — Zero-dependency PHP 8+ Model Context Protocol (MCP) server providing web scraping, SEO inspection, and Laravel codebase tooling.
+- **Sanity CMS Production Sites** — [Horizon Networks](https://horizonnetworks.nz), [Aquaheat](https://aquaheat.co.nz), [Cool Logic](https://coollogic.co.nz), [Hamilton Plumbing](https://hamiltonplumbing.nz), [Colt](https://colt.co.nz), and [Classic Metal](https://classicmetal.co.nz).
+- **Custom eCommerce & Business Platforms** — [Powerful 4x4](https://powerful4x4.co.nz), [NexGen Boxes](https://nexgenboxes.com), [PixPine](https://pixpine.com), [Plus Printers](https://plusprinters.com), and [Details RE](https://details-re.com).
 
 ---
 
@@ -205,20 +220,20 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 
 | Responsibility | Detailed Explanation |
 | :--- | :--- |
-| **Laravel Backend Architecture** | Engineered high-traffic **Laravel** web applications, RESTful APIs, normalized MySQL schemas (3NF, indexing), secure authentication (Sanctum/Passport), and a dual-panel RBAC CMS. |
-| **Order Management System (OMS)** | Designed an automated **Order Management System** with lifecycle status tracking, dedicated admin/client dashboards, and webhook-driven updates. |
+| **Laravel Backend Architecture** | Engineered high-traffic **Laravel** applications, RESTful APIs, normalized MySQL schemas (3NF, indexing), secure authentication (Sanctum/Passport), and a dual-panel RBAC CMS. |
+| **Order Management System (OMS)** | Designed an automated **Order Management System** with lifecycle tracking, admin/client dashboards, and webhook-driven status updates. |
 | **Payment Webhook Reconciliation** | Integrated **Stripe** and **PayPal** for one-time payments, subscriptions, invoices, refunds, and reliable webhook reconciliation. |
 | **UI Components & CMS** | Built reusable **Blade** and **Tailwind CSS** components alongside bespoke **WordPress** and **WooCommerce** integrations. |
-| **Performance & Technical SEO** | Improved site speed, Core Web Vitals, and search visibility via query optimization, caching, schema markup, and Cloudflare DNS/SSL. |
+| **Performance & Technical SEO** | Improved speed, Core Web Vitals, and search visibility via query optimization, caching, JSON-LD schema markup, and Cloudflare DNS/SSL. |
 
 ### OutsourceNZ — *PHP, Laravel & WordPress Developer*
 *Apr 2022 – Dec 2023 | Lahore, Pakistan*
 
 | Responsibility | Detailed Explanation |
 | :--- | :--- |
-| **WordPress Theme & Plugin Development** | Built custom themes and OOP plugins following strict WordPress coding and security standards (escaping, sanitization, nonces, capabilities). |
-| **WooCommerce API Product Sync** | Automated third-party REST API inventory and pricing synchronization using scheduled cron jobs (`wp_schedule_event`), batching, and error handling. |
-| **Loan Calculator Plugin** | Created a dynamic PHP loan calculator engine/plugin (interest rates, repayment schedules, amortization tables, real-time AJAX updates). |
+| **WordPress Theme & Plugin Development** | Built custom themes and OOP plugins following strict sanitization, escaping, nonce, and capability standards. |
+| **WooCommerce API Product Sync** | Automated third-party REST API inventory and pricing synchronization via scheduled cron jobs (`wp_schedule_event`), batching, and error handling. |
+| **Loan Calculator Plugin** | Created a dynamic PHP loan calculator plugin (amount, interest rates, repayment schedules, amortization tables, real-time AJAX updates). |
 | **Multi-Step Forms** | Designed interactive multi-step forms with session persistence, conditional logic, and client/server validation. |
 
 ### Inovedia Technologies — *PHP & Laravel Developer*
@@ -227,16 +242,16 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 | Responsibility | Detailed Explanation |
 | :--- | :--- |
 | **Laravel RESTful APIs** | Designed high-throughput RESTful APIs with Sanctum/Passport authentication, rate limiting, versioning, and Postman/OpenAPI documentation. |
-| **Telecom API Integration** | Integrated real-time **SMS, Call, and Fax telecom APIs** into WordPress with caching, rate-limit handling, logging, and admin interfaces. |
-| **Custom Plugins & Optimization** | Built maintainable custom WordPress plugins with object caching, transients, and modular MVC structure. |
+| **Telecom API Integration** | Integrated real-time **SMS, Call, and Fax telecom APIs** into WordPress with caching, rate limiting, logging, and admin interfaces. |
+| **Code Optimization & Security** | Reduced database load with object caching and transients while maintaining modular, secure MVC codebases. |
 
 ### Rays Global — *Senior PHP Developer*
 *May 2018 – Feb 2021 | Lahore, Pakistan*
 
 | Responsibility | Detailed Explanation |
 | :--- | :--- |
-| **Travel Booking Platforms** | Developed hotel/flight booking engines combining WordPress frontends with Laravel REST API backends and payment processing. |
-| **CodeIgniter News Portals** | Built dynamic MVC news portals with multi-role content publishing, moderation, and analytics. |
+| **Travel Booking Platforms** | Developed hotel and flight booking engines combining WordPress frontends with Laravel REST API backends and payment processing. |
+| **CodeIgniter News Portals** | Built dynamic MVC news portals with multi-role publishing, moderation, and analytics. |
 | **WooCommerce & Email Templates** | Delivered e-commerce stores, child theme customizations, and responsive cross-client HTML email templates. |
 
 ### Fast Link Solution — *PHP & CodeIgniter Developer*
@@ -245,7 +260,7 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 | Responsibility | Detailed Explanation |
 | :--- | :--- |
 | **Custom CMS & REST Services** | Built custom **CodeIgniter CMS** platforms and RESTful web services for content publishing, user roles, and third-party integration. |
-| **Maintenance & Redesigns** | Maintained legacy PHP codebases with bug fixes, security patches, responsive UI redesigns, and HTML email templates. |
+| **Maintenance & Redesigns** | Maintained existing PHP applications with bug fixes, security patches, responsive redesigns, and HTML email templates. |
 
 ---
 
@@ -255,6 +270,18 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 | :--- | :--- | :--- | :--- |
 | **Master of Computer Science (MCS)** | Virtual University of Pakistan | 2014–2017 | Software architecture, DBMS, web technologies, OOP, project management, network security |
 | **Bachelor of Commerce (B.Com)** | University of Punjab | 2012–2014 | Accounting, economics, business communication, banking, business mathematics |
+
+---
+
+## Courses & Certificates
+
+| Course / Certificate | Issuer | Date | Topics Covered |
+| :--- | :--- | :--- | :--- |
+| **Introduction to Artificial Intelligence** | LinkedIn | Dec 2025 | AI fundamentals, ML basics, neural networks, NLP, ethical AI |
+| **Advanced Laravel** | LinkedIn | Nov 2025 | Queues, events & listeners, broadcasting, scheduling, advanced Eloquent |
+| **PHP: Design Patterns** | LinkedIn | May 2022 | MVC, Singleton, Factory, Adapter, Facade, Strategy, Observer |
+| **Google My Business** | Google | Mar 2022 | Local SEO, profile optimization, customer engagement, insights |
+| **Google Ads Fundamentals** | Google | Sep 2019 | Campaign setup, keyword research, bidding, performance tracking |
 
 ---
 
@@ -297,11 +324,11 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 | Quality | Why It Matters | What You Get |
 | :--- | :--- | :--- |
 | **12+ Years Experience** | Proven track record across e-commerce, travel, telecom, finance, and publishing | Battle-tested architecture, cleaner code, faster delivery |
-| **Full-Stack Ownership** | From MySQL schema design and Laravel APIs to Next.js/Tailwind frontends | Single point of contact and cohesive systems |
-| **Payment Reliability** | Hands-on Stripe & PayPal webhook reconciliation experience | Fewer failed transactions, accurate order states, PCI-safe flows |
+| **Full-Stack Capability** | Handle everything from MySQL design and Laravel APIs to Next.js/Tailwind frontends | Single point of contact and cohesive systems |
+| **Payment Reliability** | Hands-on Stripe and PayPal webhook reconciliation experience | Fewer failed transactions, accurate order states, PCI-safe flows |
 | **Technical SEO & Speed** | Core Web Vitals, JSON-LD schema, caching, Cloudflare DNS/SSL | Faster load times, stronger organic visibility, better UX |
 | **Security First** | Sanitization, escaping, RBAC, nonces, CSRF/XSS/SQLi protection | Safer customer data and production-ready codebases |
-| **Long-Term Maintainability** | Clean documentation, modular code, ongoing support | Lower tech debt and smooth team handovers |
+| **Long-Term Support** | Maintenance, updates, security patches, performance monitoring | Lower tech debt and smooth team handovers |
 
 ---
 
@@ -316,7 +343,7 @@ I am **Muhammad Umar Waqas**, a **Senior Full-Stack PHP & Laravel Developer** ba
 
 <div align="center">
 
-### ⭐ Open for Senior Engineering Roles, Freelance Projects & Collaboration ⭐
+### Open for Senior Engineering Roles, Freelance Projects & Collaboration
 
 **Available for:**  
 Laravel Backend Development · Next.js & Headless CMS (Strapi / Sanity) · WordPress & WooCommerce · REST & GraphQL API Integration · Payment Gateways (Stripe / PayPal) · Technical SEO & Core Web Vitals · Code Audits & Maintenance
